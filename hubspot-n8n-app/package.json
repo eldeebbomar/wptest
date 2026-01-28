@@ -1,0 +1,22 @@
+{
+  "name": "hubspot-n8n-integration",
+  "version": "1.0.0",
+  "description": "HubSpot integration app for n8n workflow automation",
+  "private": true,
+  "scripts": {
+    "auth": "hs account auth",
+    "deploy": "hs project upload"
+  },
+  "keywords": [
+    "hubspot",
+    "n8n",
+    "integration",
+    "oauth",
+    "crm"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@hubspot/cli": "^7.11.2"
+  }
+}

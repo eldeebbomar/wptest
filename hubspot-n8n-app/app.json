@@ -1,0 +1,38 @@
+{
+  "name": "n8n Integration",
+  "description": "HubSpot integration app for n8n workflow automation. Enables reading and writing contacts, companies, and deals data.",
+  "uid": "n8n-integration",
+  "scopes": [
+    "crm.objects.contacts.read",
+    "crm.objects.contacts.write",
+    "crm.objects.companies.read",
+    "crm.objects.companies.write",
+    "crm.objects.deals.read",
+    "crm.objects.deals.write",
+    "crm.objects.owners.read",
+    "crm.schemas.contacts.read",
+    "crm.schemas.companies.read",
+    "crm.schemas.deals.read"
+  ],
+  "public": true,
+  "auth": {
+    "type": "oauth",
+    "redirectUrls": [
+      "https://n8n.srv881407.hstgr.cloud/rest/oauth2-credential/callback"
+    ],
+    "requiredScopes": [
+      "crm.objects.contacts.read",
+      "crm.objects.contacts.write",
+      "crm.objects.companies.read",
+      "crm.objects.companies.write",
+      "crm.objects.deals.read",
+      "crm.objects.deals.write",
+      "crm.objects.owners.read"
+    ],
+    "optionalScopes": [
+      "crm.schemas.contacts.read",
+      "crm.schemas.companies.read",
+      "crm.schemas.deals.read"
+    ]
+  }
+}
